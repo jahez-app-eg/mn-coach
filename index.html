@@ -367,7 +367,9 @@ html[lang="ar"] .loadbar__cap{letter-spacing:0;text-transform:none}
 }
 .railbtn:hover{box-shadow:inset 0 0 0 1.5px var(--amb);color:var(--amb)}
 .railbtn:active{transform:scale(.94)}
-html[dir="rtl"] .railbtn svg{transform:scaleX(-1)}
+#railprev svg{transform:scaleX(-1)}
+html[dir="rtl"] #railprev svg{transform:none}
+html[dir="rtl"] #railnext svg{transform:scaleX(-1)}
 .rail{
   display:flex;gap:clamp(12px,1.8vw,18px);overflow-x:auto;scroll-snap-type:x mandatory;
   padding-block:4px 8px;scrollbar-width:none;-ms-overflow-style:none;overscroll-behavior-x:contain;
@@ -378,6 +380,7 @@ html[dir="rtl"] .railbtn svg{transform:scaleX(-1)}
   clip-path:polygon(var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%,0 var(--c));
   padding:clamp(18px,2.4vw,26px);display:flex;flex-direction:column;gap:1rem;--c:18px;
 }
+.card.smp{padding-top:44px}
 .card__q{font-size:1.02rem;line-height:1.75}
 .card__q::before{content:"“";color:var(--amb);font-family:var(--hd);font-size:2rem;line-height:0;vertical-align:-.35em;margin-inline-end:.15em}
 html[lang="ar"] .card__q::before{content:"«"}
@@ -490,13 +493,14 @@ html[lang="ar"] .ftr small{letter-spacing:0;font-size:.78rem}
   <defs>
     <symbol id="fig-hero" viewBox="0 0 400 500">
       <g>
-        <circle cx="200" cy="96" r="35"/>
-        <rect x="184" y="124" width="32" height="24" rx="9"/>
-        <rect x="150" y="140" width="100" height="152" rx="36"/>
-        <rect x="118" y="152" width="30" height="164" rx="15" transform="rotate(7 133 234)"/>
-        <rect x="252" y="152" width="30" height="164" rx="15" transform="rotate(-7 267 234)"/>
-        <rect x="156" y="274" width="41" height="178" rx="19"/>
-        <rect x="203" y="274" width="41" height="178" rx="19"/>
+        <circle cx="200" cy="86" r="31"/>
+        <rect x="188" y="112" width="24" height="20" rx="7"/>
+        <path d="M155 158c0-15 11-26 26-26h38c15 0 26 11 26 26l8 66c1 9-6 16-15 16h-8l-3-44h-2l2 62h-50l2-62h-2l-3 44h-8c-9 0-16-7-15-16z"/>
+        <rect x="168" y="242" width="64" height="42" rx="14"/>
+        <rect x="126" y="160" width="24" height="148" rx="12" transform="rotate(5 138 234)"/>
+        <rect x="250" y="160" width="24" height="148" rx="12" transform="rotate(-5 262 234)"/>
+        <rect x="166" y="276" width="31" height="166" rx="15"/>
+        <rect x="203" y="276" width="31" height="166" rx="15"/>
       </g>
     </symbol>
     <symbol id="fig-bust" viewBox="0 0 64 64">
@@ -581,9 +585,9 @@ html[lang="ar"] .ftr small{letter-spacing:0;font-size:.78rem}
       </figure>
     </div>
     <div class="stats plate smp">
-      <div class="stats__i"><div class="stats__n">8</div><div class="stats__l" data-en="Years coaching" data-ar="سنوات تدريب">سنوات تدريب</div></div>
-      <div class="stats__i"><div class="stats__n">240+</div><div class="stats__l" data-en="Clients coached" data-ar="متدرّب">متدرّب</div></div>
-      <div class="stats__i"><div class="stats__n">96</div><div class="stats__l" data-en="Documented transformations" data-ar="تحوّل موثّق">تحوّل موثّق</div></div>
+      <div class="stats__i"><div class="stats__n"><span dir="ltr">8</span></div><div class="stats__l" data-en="Years coaching" data-ar="سنوات تدريب">سنوات تدريب</div></div>
+      <div class="stats__i"><div class="stats__n"><span dir="ltr">240+</span></div><div class="stats__l" data-en="Clients coached" data-ar="متدرّب">متدرّب</div></div>
+      <div class="stats__i"><div class="stats__n"><span dir="ltr">96</span></div><div class="stats__l" data-en="Documented transformations" data-ar="تحوّل موثّق">تحوّل موثّق</div></div>
     </div>
   </div>
 </section>
@@ -688,8 +692,8 @@ html[lang="ar"] .ftr small{letter-spacing:0;font-size:.78rem}
         <span class="ba__hint" data-en="Drag to compare." data-ar="اسحب للمقارنة.">اسحب للمقارنة.</span>
       </div>
       <div class="res__list">
-        <div class="res__i smp"><div class="res__n">−14 kg</div><div class="res__l" data-en="in 12 weeks" data-ar="في 12 أسبوع">في 12 أسبوع</div></div>
-        <div class="res__i smp"><div class="res__n">+7 kg</div><div class="res__l" data-en="lean mass in 16 weeks" data-ar="كتلة عضلية في 16 أسبوع">كتلة عضلية في 16 أسبوع</div></div>
+        <div class="res__i smp"><div class="res__n"><span dir="ltr">−14 kg</span></div><div class="res__l" data-en="in 12 weeks" data-ar="في 12 أسبوع">في 12 أسبوع</div></div>
+        <div class="res__i smp"><div class="res__n"><span dir="ltr">+7 kg</span></div><div class="res__l" data-en="lean mass in 16 weeks" data-ar="كتلة عضلية في 16 أسبوع">كتلة عضلية في 16 أسبوع</div></div>
         <div class="res__i smp"><div class="res__n">9</div><div class="res__l" data-en="weeks to a first pull-up" data-ar="أسبوع لأول عقلة">أسبوع لأول عقلة</div></div>
       </div>
     </div>
@@ -1037,11 +1041,27 @@ html[lang="ar"] .ftr small{letter-spacing:0;font-size:.78rem}
   document.getElementById('railprev').addEventListener('click', function () { scrollRail(-1); });
 
   var steps = Array.prototype.slice.call(document.querySelectorAll('.step'));
+  var live = [];
+  function paintSteps() {
+    var mid = window.innerHeight / 2;
+    var best = null;
+    var bestD = Infinity;
+    for (var i = 0; i < live.length; i++) {
+      var r = live[i].getBoundingClientRect();
+      var d = Math.abs(r.top + r.height / 2 - mid);
+      if (d < bestD) { bestD = d; best = live[i]; }
+    }
+    for (var j = 0; j < steps.length; j++) { steps[j].classList.toggle('on', steps[j] === best); }
+  }
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       for (var i = 0; i < entries.length; i++) {
-        entries[i].target.classList.toggle('on', entries[i].isIntersecting);
+        var t = entries[i].target;
+        var at = live.indexOf(t);
+        if (entries[i].isIntersecting && at === -1) { live.push(t); }
+        if (!entries[i].isIntersecting && at !== -1) { live.splice(at, 1); }
       }
+      paintSteps();
     }, { rootMargin: '-42% 0px -42% 0px', threshold: 0 });
     for (var s = 0; s < steps.length; s++) { io.observe(steps[s]); }
   } else {
