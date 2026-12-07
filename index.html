@@ -42,7 +42,7 @@ body{
 }
 img,svg{max-width:100%}
 h1,h2,h3,h4,p,figure,blockquote{margin:0}
-ul{margin:0;padding:0;list-style:none}
+ul,ol{margin:0;padding:0;list-style:none}
 a{color:inherit}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--amb);outline-offset:3px}
@@ -222,7 +222,7 @@ html[lang="ar"] .stats__l{letter-spacing:0;font-size:.78rem}
   font-size:clamp(1.9rem,5.6vw,3.9rem);white-space:nowrap;
 }
 html[lang="ar"] .marq__w{text-transform:none}
-.marq__w:nth-child(even){color:transparent;-webkit-text-stroke:1.5px var(--amb)}
+.marq__w:nth-child(4n+3){color:transparent;-webkit-text-stroke:1.5px var(--amb)}
 .marq__dot{width:6px;height:6px;background:var(--red);flex:0 0 auto;transform:rotate(45deg)}
 /* ---------- method ---------- */
 .method__grid{display:grid;gap:clamp(26px,5vw,60px);align-items:start}
@@ -285,14 +285,14 @@ html[lang="ar"] .ba__tag{letter-spacing:0;font-size:.74rem}
 .ba__hint{font-family:var(--mo);font-size:.7rem;color:var(--mut);margin-top:.7rem;display:block}
 html[lang="ar"] .ba__hint{font-size:.8rem}
 .res__list{display:grid;gap:1px;background:var(--line)}
-.res__i{background:var(--pl);padding:clamp(14px,2.2vw,22px);position:relative}
+.res__i{background:var(--pl);padding:clamp(14px,2.2vw,22px);position:relative;--c:14px;clip-path:polygon(var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%,0 var(--c))}
 .res__n{font-family:var(--hd);font-weight:800;font-size:clamp(1.6rem,4.4vw,2.3rem);line-height:1;color:var(--ink)}
 .res__l{font-family:var(--mo);font-size:.66rem;font-weight:600;color:var(--mut);margin-top:.35rem;line-height:1.5}
 html[lang="ar"] .res__l{font-size:.78rem}
 
 /* ---------- credentials ---------- */
 .creds{display:grid;gap:1px;background:var(--line);grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
-.cred{background:var(--pl);padding:clamp(12px,1.8vw,16px)}
+.cred{background:var(--pl);padding:clamp(12px,1.8vw,16px);--c:14px;clip-path:polygon(var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%,0 var(--c))}
 .cred__slot{position:relative;aspect-ratio:4/3;background:#0f0f14;display:grid;place-items:center;overflow:hidden}
 .cred__slot svg{width:82%;height:82%;display:block;opacity:.9}
 .cred__cap{font-family:var(--mo);font-size:.68rem;font-weight:600;color:var(--mut);margin-top:.7rem;line-height:1.5}
@@ -301,7 +301,8 @@ html[lang="ar"] .cred__cap{font-size:.8rem}
 /* ---------- packages ---------- */
 .pkgs{display:grid;gap:clamp(14px,2vw,20px);grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));align-items:stretch}
 .pkg{
-  background:var(--pl);padding:clamp(20px,2.6vw,28px);display:flex;flex-direction:column;gap:.9rem;
+  position:relative;background:var(--pl);padding:clamp(20px,2.6vw,28px);display:flex;flex-direction:column;gap:.9rem;
+  clip-path:polygon(var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%,0 var(--c));
   transition:transform .3s cubic-bezier(.2,.9,.3,1.3),background-color .25s;
   --c:18px;
 }
@@ -374,6 +375,7 @@ html[dir="rtl"] .railbtn svg{transform:scaleX(-1)}
 .rail::-webkit-scrollbar{display:none}
 .card{
   flex:0 0 min(340px,82%);scroll-snap-align:start;background:var(--pl);
+  clip-path:polygon(var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%,0 var(--c));
   padding:clamp(18px,2.4vw,26px);display:flex;flex-direction:column;gap:1rem;--c:18px;
 }
 .card__q{font-size:1.02rem;line-height:1.75}
@@ -883,6 +885,11 @@ html[lang="ar"] .ftr small{letter-spacing:0;font-size:.78rem}
   var doc = document.documentElement;
   var RM = window.matchMedia('(prefers-reduced-motion: reduce)');
   var LSKEY = 'mn-coach-lang';
+  var META = {
+    ar: { title: 'الكابتن MN — تدريب شخصي في القاهرة وأونلاين', desc: 'تدريب شخصي مع الكابتن MN: قوة، خسارة دهون، وشكل متناسق. خطط مكتوبة لجسمك وأسبوعك.' },
+    en: { title: 'Captain MN — Personal coaching in Cairo and online', desc: 'Personal coaching with Captain MN: strength, fat loss and shape. Plans written for your body and your week.' }
+  };
+  var metaDesc = document.querySelector('meta[name="description"]');
 
   function readStore(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
   function writeStore(k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
@@ -955,6 +962,8 @@ html[lang="ar"] .ftr small{letter-spacing:0;font-size:.78rem}
       var av = arias[a].getAttribute('data-aria-' + lang);
       if (av !== null) { arias[a].setAttribute('aria-label', av); }
     }
+    document.title = META[lang].title;
+    if (metaDesc) { metaDesc.setAttribute('content', META[lang].desc); }
     langBtn.textContent = langBtn.getAttribute('data-label-' + lang);
     langBtn.setAttribute('aria-label', lang === 'en' ? 'Switch to Arabic' : 'Switch to English');
     splitH1(lang);
