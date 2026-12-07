@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الكابتن MN — تدريب شخصي في القاهرة وأونلاين</title>
+<meta name="description" content="تدريب شخصي مع الكابتن MN: قوة، خسارة دهون، وشكل متناسق. خطط مكتوبة لجسمك وأسبوعك.">
+<meta name="theme-color" content="#0a0a0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Big+Shoulders+Display:wght@800&family=IBM+Plex+Sans+Arabic:wght@400;600&family=JetBrains+Mono:wght@600&family=Lalezar&display=swap" rel="stylesheet">
+<style>
+/* ---------- tokens ---------- */
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#0a0a0d;
+  --ink:#f3efe7;
+  --red:#e5322d;
+  --amb:#c9a46b;
+  --pl:#14141a;
+  --mut:#f3efe7b0;
+  --line:#f3efe71f;
+  --c:16px;
+  --cl:24px;
+  --hd:'Big Shoulders Display','Arial Narrow',sans-serif;
+  --bd:'Archivo',system-ui,sans-serif;
+  --mo:'JetBrains Mono',ui-monospace,monospace;
+  --wrap:min(1180px,100% - 40px);
+  color-scheme:dark;
+}
+html[lang="ar"]{
+  --hd:'Lalezar','IBM Plex Sans Arabic',sans-serif;
+  --bd:'IBM Plex Sans Arabic',system-ui,sans-serif;
+  --mo:'IBM Plex Sans Arabic',system-ui,sans-serif;
+}
+html{overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--bd);font-size:clamp(15px,.35vw + 14px,17px);
+  line-height:1.7;font-weight:400;
+  overflow-x:clip;
+}
+img,svg{max-width:100%}
+h1,h2,h3,h4,p,figure,blockquote{margin:0}
+ul{margin:0;padding:0;list-style:none}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--amb);outline-offset:3px}
+::selection{background:var(--red);color:#fff}
+.wrap{width:var(--wrap);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ---------- shared shapes ---------- */
+.plate{
+  position:relative;background:var(--pl);
+  clip-path:polygon(var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%,0 var(--c));
+}
+.plate--big{--c:var(--cl)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  min-height:48px;padding:0 1.35rem;
+  font-family:var(--mo);font-size:.8rem;font-weight:600;letter-spacing:.04em;
+  text-decoration:none;border:0;cursor:pointer;background:transparent;color:var(--ink);
+  clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+  transition:transform .28s cubic-bezier(.2,.9,.3,1.4),background-color .2s,color .2s;
+}
+html[lang="ar"] .btn{letter-spacing:0}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:scale(.97)}
+.btn--pri{background:var(--red);color:#fff}
+.btn--pri:hover{background:#f04641}
+.btn--sec{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn--sec:hover{box-shadow:inset 0 0 0 1.5px var(--amb);color:var(--amb)}
+.btn--sm{min-height:44px;padding:0 1rem;font-size:.74rem}
+.kicker{
+  font-family:var(--mo);font-size:.74rem;font-weight:600;letter-spacing:.16em;
+  color:var(--amb);text-transform:uppercase;
+}
+html[lang="ar"] .kicker{letter-spacing:0;text-transform:none;font-size:.86rem}
+h2.h2{
+  font-family:var(--hd);font-weight:800;line-height:.95;
+  font-size:clamp(2.5rem,8vw,5rem);text-transform:uppercase;
+}
+html[lang="ar"] h2.h2{text-transform:none;line-height:1.1}
+.lead{color:var(--mut);max-width:60ch}
+.smp{position:relative}
+.smp::after{
+  content:"Sample";position:absolute;top:0;inset-inline-end:0;z-index:2;
+  font-family:var(--mo);font-size:.58rem;font-weight:600;letter-spacing:.1em;
+  color:#0a0a0d;background:var(--amb);padding:.2rem .45rem .22rem;
+  clip-path:polygon(0 0,100% 0,100% 100%,8px 100%,0 calc(100% - 8px));
+}
+html[lang="ar"] .smp::after{content:"نموذج";letter-spacing:0;font-size:.68rem}
+.section{padding-block:clamp(64px,10vw,128px);position:relative}
+.section__head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:clamp(12px,2vw,24px);justify-content:space-between;margin-bottom:clamp(28px,4vw,48px)}
+.hair{height:1px;background:var(--line);border:0;margin:0}
+
+/* ---------- header ---------- */
+.hdr{
+  position:sticky;top:0;z-index:60;
+  background:rgba(10,10,13,.74);
+  -webkit-backdrop-filter:blur(14px) saturate(130%);
+  backdrop-filter:blur(14px) saturate(130%);
+  border-bottom:1px solid var(--line);
+  padding-top:env(safe-area-inset-top);
+}
+.hdr__in{
+  width:min(1180px,100% - 32px);margin-inline:auto;
+  display:flex;align-items:center;gap:clamp(.5rem,2vw,1.5rem);min-height:62px;
+}
+.logo{
+  font-family:var(--hd);font-weight:800;font-size:1.45rem;line-height:1;
+  letter-spacing:.06em;text-decoration:none;margin-inline-end:auto;
+}
+html[lang="ar"] .logo{letter-spacing:.02em}
+.nav{display:none;gap:1.5rem;align-items:center}
+@media (min-width:900px){.nav{display:flex}}
+.nav a{
+  font-family:var(--mo);font-size:.72rem;font-weight:600;letter-spacing:.06em;
+  text-decoration:none;color:var(--mut);padding:.5rem 0;position:relative;
+  transition:color .2s;
+}
+html[lang="ar"] .nav a{letter-spacing:0;font-size:.84rem}
+.nav a::after{
+  content:"";position:absolute;inset-inline:0;bottom:.2rem;height:1px;
+  background:var(--red);transform:scaleX(0);transform-origin:var(--nav-o,left);
+  transition:transform .3s cubic-bezier(.2,.9,.3,1.3);
+}
+html[dir="rtl"]{--nav-o:right}
+html[dir="ltr"]{--nav-o:left}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{transform:scaleX(1)}
+.lang{
+  min-width:44px;min-height:44px;display:inline-grid;place-items:center;
+  background:transparent;border:0;cursor:pointer;
+  font-family:var(--mo);font-size:.76rem;font-weight:600;letter-spacing:.06em;
+  color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);
+  transition:color .2s,box-shadow .2s;
+}
+.lang:hover{color:var(--amb);box-shadow:inset 0 0 0 1.5px var(--amb)}
+.prog{
+  position:absolute;inset-inline:0;bottom:-1px;height:2px;background:var(--red);
+  transform:scaleX(0);transform-origin:left;will-change:transform;
+}
+html[dir="rtl"] .prog{transform-origin:right}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding-block:clamp(40px,7vw,88px) clamp(52px,8vw,104px)}
+.beam{
+  position:absolute;top:-30%;inset-inline-end:-10%;width:min(760px,86vw);height:170%;
+  background:linear-gradient(102deg,transparent 38%,rgba(201,164,107,.15) 49%,rgba(201,164,107,.05) 58%,transparent 66%);
+  transform:rotate(-9deg);pointer-events:none;
+}
+.hero__glow{
+  position:absolute;top:6%;inset-inline-end:4%;width:min(520px,72vw);aspect-ratio:1;
+  background:radial-gradient(circle,rgba(201,164,107,.2),rgba(201,164,107,0) 68%);
+  pointer-events:none;
+}
+.hero__grid{position:relative;display:grid;gap:clamp(30px,5vw,60px);align-items:center}
+@media (min-width:900px){.hero__grid{grid-template-columns:1.15fr .85fr}}
+.hero__kicker{margin-bottom:clamp(14px,2vw,22px)}
+.h1{
+  font-family:var(--hd);font-weight:800;line-height:.9;text-transform:uppercase;
+  font-size:clamp(3.6rem,13vw,9rem);letter-spacing:-.01em;
+}
+html[lang="ar"] .h1{font-size:clamp(3rem,11vw,7rem);line-height:1.08;text-transform:none;letter-spacing:0}
+.u{display:inline-block;white-space:nowrap}
+.u + .u{margin-inline-start:.16em}
+html[lang="ar"] .u + .u{margin-inline-start:.22em}
+.l{
+  display:inline-block;
+  transition:transform .34s cubic-bezier(.2,.9,.3,1.5),color .22s;
+}
+.l:hover,.l:focus-visible{transform:translateY(-.09em) rotate(-5deg) skewX(-7deg);color:var(--red)}
+@keyframes rise{from{opacity:0;transform:translateY(.55em) rotate(7deg)}to{opacity:1;transform:none}}
+.u{animation:rise .82s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0) * 40ms)}
+.hero__lead{margin-top:clamp(18px,2.4vw,26px);font-size:clamp(1rem,.4vw + .95rem,1.12rem)}
+.rot{
+  margin-top:clamp(14px,2vw,20px);display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap;
+  font-family:var(--mo);font-size:clamp(.78rem,.4vw + .7rem,.92rem);font-weight:600;
+  color:var(--mut);
+}
+html[lang="ar"] .rot{font-size:clamp(.86rem,.4vw + .78rem,1rem)}
+.rot__w{color:var(--amb);position:relative;display:inline-block;min-width:5.6em;text-align:start}
+.rot__w span{display:inline-block;animation:none}
+.rot__w span.in{animation:slideIn .42s cubic-bezier(.2,.9,.3,1.3) both}
+@keyframes slideIn{from{opacity:0;transform:translateY(.7em)}to{opacity:1;transform:none}}
+.hero__cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:clamp(22px,3vw,32px)}
+.hero__fig{position:relative;justify-self:center;width:min(100%,420px);perspective:900px}
+.hero__fig::before{
+  content:"";position:absolute;inset-block:0;inset-inline-start:18px;width:100%;
+  background:var(--red);clip-path:polygon(var(--cl) 0,100% 0,100% calc(100% - var(--cl)),calc(100% - var(--cl)) 100%,0 100%,0 var(--cl));
+  transform:translate(10px,10px);opacity:.92;
+}
+.hero__frame{
+  position:relative;aspect-ratio:4/5;overflow:hidden;background:#101015;
+  transform-style:preserve-3d;transition:transform .18s ease-out;
+  clip-path:polygon(var(--cl) 0,100% 0,100% calc(100% - var(--cl)),calc(100% - var(--cl)) 100%,0 100%,0 var(--cl));
+}
+.hero__frame svg{width:100%;height:100%;display:block}
+.hero__fig.smp::after{top:10px;inset-inline-end:10px}
+.stats{
+  margin-top:clamp(34px,5vw,56px);display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1px;background:var(--line);position:relative;
+}
+.stats__i{background:var(--pl);padding:clamp(14px,2.4vw,24px) clamp(12px,2vw,22px)}
+.stats__n{font-family:var(--hd);font-weight:800;font-size:clamp(1.7rem,5vw,2.7rem);line-height:1;color:var(--amb)}
+.stats__l{font-family:var(--mo);font-size:.66rem;font-weight:600;letter-spacing:.06em;color:var(--mut);margin-top:.45rem;line-height:1.5}
+html[lang="ar"] .stats__l{letter-spacing:0;font-size:.78rem}
+
+/* ---------- marquee ---------- */
+.marq{
+  direction:ltr;overflow:hidden;position:relative;
+  border-block:1px solid var(--line);padding-block:clamp(12px,2vw,20px);
+  background:linear-gradient(180deg,rgba(20,20,26,.55),rgba(10,10,13,0));
+}
+.marq__track{display:flex;align-items:center;gap:clamp(16px,3vw,40px);width:max-content;animation:marq 26s linear infinite;will-change:transform}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marq__w{
+  font-family:var(--hd);font-weight:800;line-height:1;text-transform:uppercase;
+  font-size:clamp(1.9rem,5.6vw,3.9rem);white-space:nowrap;
+}
+html[lang="ar"] .marq__w{text-transform:none}
+.marq__w:nth-child(even){color:transparent;-webkit-text-stroke:1.5px var(--amb)}
+.marq__dot{width:6px;height:6px;background:var(--red);flex:0 0 auto;transform:rotate(45deg)}
+/* ---------- method ---------- */
+.method__grid{display:grid;gap:clamp(26px,5vw,60px);align-items:start}
+@media (min-width:900px){.method__grid{grid-template-columns:.9fr 1.1fr}}
+.method__head{position:sticky;top:calc(78px + env(safe-area-inset-top));align-self:start}
+.method__head .lead{margin-top:clamp(12px,2vw,18px);max-width:34ch}
+.steps{counter-reset:st;display:grid;gap:clamp(22px,3.2vw,38px)}
+.step{
+  counter-increment:st;display:grid;grid-template-columns:auto 1fr;
+  gap:clamp(12px,2vw,24px);opacity:.4;transition:opacity .45s ease;
+}
+.step.on{opacity:1}
+.step__n{
+  font-family:var(--hd);font-weight:800;font-size:clamp(2.2rem,6vw,3.4rem);line-height:.85;
+  color:transparent;-webkit-text-stroke:1.5px var(--ink);
+  transition:color .35s,-webkit-text-stroke-color .35s;
+  padding-top:.1em;
+}
+.step__n::before{content:counter(st,decimal-leading-zero)}
+.step.on .step__n{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.step__t{font-family:var(--hd);font-weight:800;font-size:clamp(1.35rem,3.4vw,2rem);line-height:1.05;text-transform:uppercase}
+html[lang="ar"] .step__t{text-transform:none;line-height:1.2}
+.step__d{color:var(--mut);margin-top:.4rem;max-width:44ch;font-size:.98rem}
+
+/* ---------- results ---------- */
+.res__grid{display:grid;gap:clamp(20px,3vw,32px);align-items:start}
+@media (min-width:900px){.res__grid{grid-template-columns:1.35fr .65fr}}
+.ba{
+  position:relative;direction:ltr;aspect-ratio:16/11;background:#101015;overflow:hidden;
+  clip-path:polygon(var(--cl) 0,100% 0,100% calc(100% - var(--cl)),calc(100% - var(--cl)) 100%,0 100%,0 var(--cl));
+  --p:50%;
+  touch-action:pan-y;
+}
+.ba__layer{position:absolute;inset:0;display:block}
+.ba__layer svg{width:100%;height:100%;display:block}
+.ba__before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba__before .ba__bg{background:linear-gradient(180deg,#17171e,#0c0c10)}
+.ba__after .ba__bg{background:linear-gradient(180deg,#1c1a16,#0a0a0d)}
+.ba__bg{position:absolute;inset:0}
+.ba__rim{position:absolute;inset:0;background:radial-gradient(120% 80% at 70% 12%,rgba(201,164,107,.22),transparent 62%)}
+.ba__input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none;background:transparent}
+.ba__input::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:100%}
+.ba__input::-moz-range-thumb{width:44px;height:100%;border:0}
+.ba__line{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--red);pointer-events:none;transform:translateX(-1px)}
+.ba__knob{
+  position:absolute;top:50%;left:var(--p);width:16px;height:16px;background:var(--red);
+  transform:translate(-50%,-50%) rotate(45deg);pointer-events:none;
+  box-shadow:0 0 0 4px rgba(229,50,45,.18);
+}
+.ba:focus-within{outline:2px solid var(--amb);outline-offset:4px}
+.ba__tag{
+  position:absolute;bottom:12px;font-family:var(--mo);font-size:.62rem;font-weight:600;
+  letter-spacing:.08em;padding:.25rem .5rem;background:rgba(10,10,13,.82);color:var(--ink);
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%);
+  pointer-events:none;z-index:3;
+}
+html[lang="ar"] .ba__tag{letter-spacing:0;font-size:.74rem}
+.ba__tag--b{left:12px}
+.ba__tag--a{right:12px}
+.ba__hint{font-family:var(--mo);font-size:.7rem;color:var(--mut);margin-top:.7rem;display:block}
+html[lang="ar"] .ba__hint{font-size:.8rem}
+.res__list{display:grid;gap:1px;background:var(--line)}
+.res__i{background:var(--pl);padding:clamp(14px,2.2vw,22px);position:relative}
+.res__n{font-family:var(--hd);font-weight:800;font-size:clamp(1.6rem,4.4vw,2.3rem);line-height:1;color:var(--ink)}
+.res__l{font-family:var(--mo);font-size:.66rem;font-weight:600;color:var(--mut);margin-top:.35rem;line-height:1.5}
+html[lang="ar"] .res__l{font-size:.78rem}
+
+/* ---------- credentials ---------- */
+.creds{display:grid;gap:1px;background:var(--line);grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.cred{background:var(--pl);padding:clamp(12px,1.8vw,16px)}
+.cred__slot{position:relative;aspect-ratio:4/3;background:#0f0f14;display:grid;place-items:center;overflow:hidden}
+.cred__slot svg{width:82%;height:82%;display:block;opacity:.9}
+.cred__cap{font-family:var(--mo);font-size:.68rem;font-weight:600;color:var(--mut);margin-top:.7rem;line-height:1.5}
+html[lang="ar"] .cred__cap{font-size:.8rem}
+
+/* ---------- packages ---------- */
+.pkgs{display:grid;gap:clamp(14px,2vw,20px);grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));align-items:stretch}
+.pkg{
+  background:var(--pl);padding:clamp(20px,2.6vw,28px);display:flex;flex-direction:column;gap:.9rem;
+  transition:transform .3s cubic-bezier(.2,.9,.3,1.3),background-color .25s;
+  --c:18px;
+}
+.pkg:hover,.pkg:focus-within{transform:translateY(-4px);background:#17171f}
+.pkg--hi{box-shadow:inset 0 4px 0 var(--red)}
+.pkg__mark{
+  position:absolute;top:0;inset-inline-end:0;font-family:var(--mo);font-size:.6rem;font-weight:600;
+  letter-spacing:.08em;background:var(--red);color:#fff;padding:.24rem .5rem;
+  clip-path:polygon(0 0,100% 0,100% 100%,8px 100%,0 calc(100% - 8px));
+}
+html[lang="ar"] .pkg__mark{letter-spacing:0;font-size:.72rem}
+.pkg__name{font-family:var(--hd);font-weight:800;font-size:clamp(1.5rem,3.6vw,2.1rem);line-height:1;text-transform:uppercase}
+html[lang="ar"] .pkg__name{text-transform:none;line-height:1.15}
+.pkg__dur{font-family:var(--mo);font-size:.7rem;font-weight:600;color:var(--mut)}
+html[lang="ar"] .pkg__dur{font-size:.82rem}
+.pkg__price{font-family:var(--hd);font-weight:800;font-size:clamp(1.9rem,5vw,2.6rem);line-height:1;color:var(--amb);display:flex;align-items:baseline;gap:.35rem}
+.pkg__cur{font-family:var(--mo);font-size:.72rem;font-weight:600;color:var(--mut);letter-spacing:.04em}
+html[lang="ar"] .pkg__cur{letter-spacing:0;font-size:.84rem}
+.pkg__feat{display:grid;gap:.45rem;margin:.2rem 0 .6rem;color:var(--mut);font-size:.95rem}
+.pkg__feat li{display:flex;gap:.55rem;align-items:flex-start}
+.pkg__feat li::before{content:"";flex:0 0 auto;width:6px;height:6px;margin-top:.62em;background:var(--amb);transform:rotate(45deg)}
+.pkg__cta{margin-top:auto}
+.pkg--hi .pkg__cta .btn{background:var(--red);color:#fff}
+.pkg--hi .pkg__cta .btn:hover{background:#f04641}
+
+/* signature: the load bar */
+.loadbar{display:flex;align-items:center;gap:.8rem;font-family:var(--mo);font-size:.66rem;color:var(--mut);font-weight:600}
+html[lang="ar"] .loadbar{font-size:.8rem}
+.loadbar__rail{position:relative;width:clamp(96px,22vw,132px);height:34px;flex:0 0 auto}
+.loadbar__bar{position:absolute;inset-inline:6px;top:50%;height:6px;transform:translateY(-50%);background:#1d1d26;box-shadow:inset 0 0 0 1px #33333d}
+.loadbar__p{
+  position:absolute;top:50%;width:9px;height:30px;background:linear-gradient(180deg,#3c3c48,#1b1b23);
+  box-shadow:inset 0 0 0 1px #4c4c5c;
+  transform:translateY(-50%) scaleY(.15);opacity:0;
+  transition:transform .5s cubic-bezier(.2,.9,.3,1.5),opacity .3s,box-shadow .3s;
+}
+.loadbar[data-load="1"] .loadbar__p[data-i="1"],
+.loadbar[data-load="2"] .loadbar__p[data-i="1"],
+.loadbar[data-load="2"] .loadbar__p[data-i="2"],
+.loadbar[data-load="3"] .loadbar__p[data-i="1"],
+.loadbar[data-load="3"] .loadbar__p[data-i="2"],
+.loadbar[data-load="3"] .loadbar__p[data-i="3"]{opacity:1;transform:translateY(-50%) scaleY(1)}
+.loadbar__p[data-i="1"]{inset-inline-start:14px}
+.loadbar__p[data-i="2"]{inset-inline-start:27px}
+.loadbar__p[data-i="3"]{inset-inline-start:40px}
+.loadbar[data-load="3"] .loadbar__p{box-shadow:inset 0 0 0 1px #6a5340}
+.loadbar__cap{color:var(--amb);letter-spacing:.1em;text-transform:uppercase}
+html[lang="ar"] .loadbar__cap{letter-spacing:0;text-transform:none}
+.loadbar__v{display:none}
+.loadbar[data-load="0"] .loadbar__v[data-v="0"],
+.loadbar[data-load="1"] .loadbar__v[data-v="1"],
+.loadbar[data-load="2"] .loadbar__v[data-v="2"],
+.loadbar[data-load="3"] .loadbar__v[data-v="3"]{display:inline}
+
+/* ---------- reviews ---------- */
+.railbtns{display:flex;gap:.5rem}
+.railbtn{
+  width:44px;height:44px;display:grid;place-items:center;background:transparent;cursor:pointer;
+  border:0;box-shadow:inset 0 0 0 1.5px var(--line);color:var(--ink);
+  clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);
+  transition:box-shadow .2s,color .2s,transform .2s;
+}
+.railbtn:hover{box-shadow:inset 0 0 0 1.5px var(--amb);color:var(--amb)}
+.railbtn:active{transform:scale(.94)}
+html[dir="rtl"] .railbtn svg{transform:scaleX(-1)}
+.rail{
+  display:flex;gap:clamp(12px,1.8vw,18px);overflow-x:auto;scroll-snap-type:x mandatory;
+  padding-block:4px 8px;scrollbar-width:none;-ms-overflow-style:none;overscroll-behavior-x:contain;
+}
+.rail::-webkit-scrollbar{display:none}
+.card{
+  flex:0 0 min(340px,82%);scroll-snap-align:start;background:var(--pl);
+  padding:clamp(18px,2.4vw,26px);display:flex;flex-direction:column;gap:1rem;--c:18px;
+}
+.card__q{font-size:1.02rem;line-height:1.75}
+.card__q::before{content:"“";color:var(--amb);font-family:var(--hd);font-size:2rem;line-height:0;vertical-align:-.35em;margin-inline-end:.15em}
+html[lang="ar"] .card__q::before{content:"«"}
+.card__by{display:flex;align-items:center;gap:.7rem;margin-top:auto}
+.card__av{
+  width:38px;height:38px;flex:0 0 auto;display:grid;place-items:center;
+  background:#1c1c24;box-shadow:inset 0 0 0 1px var(--line);color:var(--mut);
+  clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+}
+.card__av svg{width:20px;height:20px}
+.card__nm{font-family:var(--mo);font-size:.7rem;font-weight:600;color:var(--mut);position:relative}
+html[lang="ar"] .card__nm{font-size:.82rem}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:1px;background:var(--line);max-width:860px}
+.faq details{background:var(--pl)}
+.faq summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:1rem;
+  padding:clamp(16px,2.2vw,22px) clamp(16px,2.2vw,24px);min-height:56px;
+  font-family:var(--bd);font-weight:600;font-size:clamp(1rem,.4vw + .95rem,1.1rem);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:focus-visible{outline-offset:-3px}
+.faq__ic{position:relative;flex:0 0 auto;width:18px;height:18px;margin-inline-start:auto;transition:transform .3s cubic-bezier(.2,.9,.3,1.3)}
+.faq__ic::before,.faq__ic::after{content:"";position:absolute;inset-inline:0;top:50%;height:2px;background:var(--amb);transform:translateY(-50%)}
+.faq__ic::after{transform:translateY(-50%) rotate(90deg);transition:transform .3s}
+.faq details[open] .faq__ic{transform:rotate(45deg)}
+.faq details[open] .faq__ic::after{transform:translateY(-50%) rotate(0deg)}
+.faq__a{color:var(--mut);padding:0 clamp(16px,2.2vw,24px) clamp(18px,2.4vw,24px);max-width:62ch}
+
+/* ---------- final cta ---------- */
+.cta{position:relative;overflow:hidden;text-align:center;padding-block:clamp(72px,11vw,140px)}
+.cta__glow{
+  position:absolute;top:-40%;left:50%;width:min(900px,120vw);aspect-ratio:2/1;transform:translateX(-50%);
+  background:radial-gradient(ellipse at center,rgba(201,164,107,.2),rgba(201,164,107,0) 66%);
+  pointer-events:none;
+}
+.cta h2{position:relative;font-family:var(--hd);font-weight:800;line-height:.92;text-transform:uppercase;font-size:clamp(2.7rem,10vw,7rem)}
+html[lang="ar"] .cta h2{text-transform:none;line-height:1.06}
+.cta p{position:relative;color:var(--mut);max-width:46ch;margin:clamp(14px,2vw,22px) auto 0}
+.cta__row{position:relative;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:clamp(24px,3.4vw,36px)}
+.socials{position:relative;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:.8rem}
+
+/* ---------- footer ---------- */
+.ftr{border-top:1px solid var(--line);padding-block:clamp(22px,3vw,32px);padding-bottom:calc(clamp(22px,3vw,32px) + env(safe-area-inset-bottom))}
+.ftr__in{display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center;justify-content:space-between}
+.ftr small{font-family:var(--mo);font-size:.66rem;color:var(--mut);letter-spacing:.04em}
+html[lang="ar"] .ftr small{letter-spacing:0;font-size:.78rem}
+
+/* ---------- back to top ---------- */
+.totop{
+  position:fixed;z-index:65;inset-inline-end:14px;bottom:calc(14px + env(safe-area-inset-bottom));
+  width:46px;height:46px;display:grid;place-items:center;border:0;cursor:pointer;
+  background:var(--red);color:#fff;opacity:0;pointer-events:none;
+  transform:translateY(10px);
+  clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);
+  transition:opacity .3s,transform .3s;
+}
+.totop.on{opacity:1;pointer-events:auto;transform:none}
+.totop:active{transform:scale(.95)}
+
+/* ---------- burst glyphs ---------- */
+.burst{
+  position:fixed;z-index:90;pointer-events:none;font-family:var(--hd);font-weight:800;
+  font-size:clamp(1.1rem,2.6vw,1.7rem);line-height:1;will-change:transform,opacity;
+  animation:fly .9s cubic-bezier(.2,.7,.3,1) forwards;
+}
+@keyframes fly{
+  0%{opacity:1;transform:translate(-50%,-50%) rotate(0deg) scale(1)}
+  100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) rotate(var(--rot)) scale(.35)}
+}
+
+/* ---------- grain ---------- */
+.grain{
+  position:fixed;inset:0;z-index:80;pointer-events:none;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:180px 180px;
+}
+
+
+.plate.smp::after,.stats.smp::after,.pkg.smp::after,.card.smp::after,.ba.smp::after{top:12px;inset-inline-end:12px}
+.pkg--hi.smp::after{top:40px}
+
+/* ---------- small screens ---------- */
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .stats__i{display:flex;align-items:baseline;gap:.7rem}
+  .stats__l{margin-top:0}
+  .hero__fig::before{inset-inline-start:12px}
+}
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+    scroll-behavior:auto !important;
+  }
+  .marq__track{animation:none !important}
+  .u{animation:none !important;opacity:1;transform:none}
+  .hero__frame{transition:none !important}
+  .burst{display:none !important}
+  .rot__w span.in{animation:none !important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <defs>
+    <symbol id="fig-hero" viewBox="0 0 400 500">
+      <g>
+        <circle cx="200" cy="96" r="35"/>
+        <rect x="184" y="124" width="32" height="24" rx="9"/>
+        <rect x="150" y="140" width="100" height="152" rx="36"/>
+        <rect x="118" y="152" width="30" height="164" rx="15" transform="rotate(7 133 234)"/>
+        <rect x="252" y="152" width="30" height="164" rx="15" transform="rotate(-7 267 234)"/>
+        <rect x="156" y="274" width="41" height="178" rx="19"/>
+        <rect x="203" y="274" width="41" height="178" rx="19"/>
+      </g>
+    </symbol>
+    <symbol id="fig-bust" viewBox="0 0 64 64">
+      <g fill="currentColor">
+        <circle cx="32" cy="24" r="12"/>
+        <path d="M10 58c0-12 10-21 22-21s22 9 22 21z"/>
+      </g>
+    </symbol>
+    <symbol id="cert" viewBox="0 0 240 180">
+      <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square">
+        <rect x="16" y="14" width="208" height="152" rx="2"/>
+        <path d="M34 46h84M34 62h132M34 78h112M34 100h62"/>
+        <circle cx="176" cy="118" r="17"/>
+        <path d="M167 133l-4 23 13-8 13 8-4-23"/>
+      </g>
+    </symbol>
+    <symbol id="arr" viewBox="0 0 24 24">
+      <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+    </symbol>
+    <symbol id="up" viewBox="0 0 24 24">
+      <path d="M12 19V6M6 12l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hdr">
+  <div class="hdr__in">
+    <a class="logo" href="#top" aria-label="Captain MN">MN</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#method" data-en="Method" data-ar="الطريقة">الطريقة</a>
+      <a href="#results" data-en="Results" data-ar="النتائج">النتائج</a>
+      <a href="#packages" data-en="Packages" data-ar="الباقات">الباقات</a>
+      <a href="#reviews" data-en="Reviews" data-ar="آراء">آراء</a>
+      <a href="#faq" data-en="FAQ" data-ar="أسئلة">أسئلة</a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language" data-label-en="عربي" data-label-ar="EN">EN</button>
+    <a class="btn btn--pri btn--sm" href="#cta" data-en="Book a call" data-ar="احجز مكالمة">احجز مكالمة</a>
+  </div>
+  <span class="prog" id="prog" aria-hidden="true"></span>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="hero-h">
+  <span class="beam" aria-hidden="true"></span>
+  <span class="hero__glow" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="hero__grid">
+      <div class="hero__txt">
+        <p class="kicker hero__kicker" data-en="Personal coaching in Cairo and online" data-ar="تدريب شخصي في القاهرة وأونلاين">تدريب شخصي في القاهرة وأونلاين</p>
+        <h1 class="h1" id="hero-h" data-en="Built under load." data-ar="قوة تُبنى تحت الحِمل" aria-label="قوة تُبنى تحت الحِمل">قوة تُبنى تحت الحِمل</h1>
+        <p class="lead hero__lead" data-en="Strength, fat loss and shape, coached one session at a time by Captain MN. Every plan is written for your body, your week and your goal." data-ar="قوة وخسارة دهون وشكل متناسق بإشراف الكابتن MN، جلسة بجلسة. كل خطة مكتوبة لجسمك وأسبوعك وهدفك.">قوة وخسارة دهون وشكل متناسق بإشراف الكابتن MN، جلسة بجلسة. كل خطة مكتوبة لجسمك وأسبوعك وهدفك.</p>
+        <p class="rot">
+          <span data-en="Programmes for" data-ar="برامج لـ">برامج لـ</span>
+          <span class="rot__w" id="rotw" data-words-en="fat loss|muscle|strength|mobility" data-words-ar="حرق الدهون|بناء العضلات|القوة|المرونة"><span class="in">حرق الدهون</span></span>
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--pri" href="#packages" data-en="See packages" data-ar="شوف الباقات">شوف الباقات</a>
+          <a class="btn btn--sec" href="#cta" data-en="Book a call" data-ar="احجز مكالمة">احجز مكالمة</a>
+        </div>
+      </div>
+      <figure class="hero__fig smp">
+        <div class="hero__frame" id="tilt">
+          <svg viewBox="0 0 400 500" role="img" aria-label="Captain photo placeholder" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="gfig" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#4a4a58"/>
+                <stop offset=".55" stop-color="#2a2a34"/>
+                <stop offset="1" stop-color="#15151b"/>
+              </linearGradient>
+              <radialGradient id="grim" cx=".72" cy=".18" r=".85">
+                <stop offset="0" stop-color="#c9a46b" stop-opacity=".34"/>
+                <stop offset=".6" stop-color="#c9a46b" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="400" height="500" fill="#0d0d12"/>
+            <rect width="400" height="500" fill="url(#grim)"/>
+            <use href="#fig-hero" fill="url(#gfig)"/>
+            <ellipse cx="200" cy="470" rx="120" ry="16" fill="#000" opacity=".45"/>
+          </svg>
+        </div>
+      </figure>
+    </div>
+    <div class="stats plate smp">
+      <div class="stats__i"><div class="stats__n">8</div><div class="stats__l" data-en="Years coaching" data-ar="سنوات تدريب">سنوات تدريب</div></div>
+      <div class="stats__i"><div class="stats__n">240+</div><div class="stats__l" data-en="Clients coached" data-ar="متدرّب">متدرّب</div></div>
+      <div class="stats__i"><div class="stats__n">96</div><div class="stats__l" data-en="Documented transformations" data-ar="تحوّل موثّق">تحوّل موثّق</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="marq" aria-hidden="true">
+  <div class="marq__track">
+    <span class="marq__w" data-en="Strength" data-ar="قوة">قوة</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Mobility" data-ar="مرونة">مرونة</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Nutrition" data-ar="تغذية">تغذية</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Discipline" data-ar="انتظام">انتظام</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Recovery" data-ar="استشفاء">استشفاء</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Strength" data-ar="قوة">قوة</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Mobility" data-ar="مرونة">مرونة</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Nutrition" data-ar="تغذية">تغذية</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Discipline" data-ar="انتظام">انتظام</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Recovery" data-ar="استشفاء">استشفاء</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Strength" data-ar="قوة">قوة</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Mobility" data-ar="مرونة">مرونة</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Nutrition" data-ar="تغذية">تغذية</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Discipline" data-ar="انتظام">انتظام</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Recovery" data-ar="استشفاء">استشفاء</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Strength" data-ar="قوة">قوة</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Mobility" data-ar="مرونة">مرونة</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Nutrition" data-ar="تغذية">تغذية</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Discipline" data-ar="انتظام">انتظام</span><span class="marq__dot"></span>
+    <span class="marq__w" data-en="Recovery" data-ar="استشفاء">استشفاء</span><span class="marq__dot"></span>
+  </div>
+</section>
+
+<section class="section" id="method" aria-labelledby="method-h">
+  <div class="wrap">
+    <div class="method__grid">
+      <div class="method__head">
+        <p class="kicker" data-en="The method" data-ar="الطريقة">الطريقة</p>
+        <h2 class="h2" id="method-h" data-en="Four steps, in order" data-ar="أربع خطوات بالترتيب">أربع خطوات بالترتيب</h2>
+        <p class="lead" data-en="No guesswork and no generic plan. The sequence is the same for a first-time lifter and for someone chasing a number." data-ar="مفيش تخمين ومفيش خطة جاهزة. الترتيب واحد سواء أول مرة ترفع أو بتجري ورا رقم.">مفيش تخمين ومفيش خطة جاهزة. الترتيب واحد سواء أول مرة ترفع أو بتجري ورا رقم.</p>
+      </div>
+      <ol class="steps" id="steps">
+        <li class="step">
+          <span class="step__n" aria-hidden="true"></span>
+          <div>
+            <h3 class="step__t" data-en="Assessment" data-ar="التقييم">التقييم</h3>
+            <p class="step__d" data-en="We measure strength, mobility and habits before touching a barbell." data-ar="نقيس القوة والمرونة والعادات قبل أن نلمس أي حديد.">نقيس القوة والمرونة والعادات قبل أن نلمس أي حديد.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true"></span>
+          <div>
+            <h3 class="step__t" data-en="Programme" data-ar="البرنامج">البرنامج</h3>
+            <p class="step__d" data-en="A written plan for training, food and recovery, built around your week." data-ar="خطة مكتوبة للتمرين والتغذية والاستشفاء مبنية على أسبوعك.">خطة مكتوبة للتمرين والتغذية والاستشفاء مبنية على أسبوعك.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true"></span>
+          <div>
+            <h3 class="step__t" data-en="Coaching" data-ar="التدريب">التدريب</h3>
+            <p class="step__d" data-en="Sessions and daily check-ins keep your form and your consistency honest." data-ar="جلسات ومتابعة يومية تضبط أداءك وانتظامك.">جلسات ومتابعة يومية تضبط أداءك وانتظامك.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true"></span>
+          <div>
+            <h3 class="step__t" data-en="Adjustment" data-ar="التعديل">التعديل</h3>
+            <p class="step__d" data-en="Every two weeks we review the numbers and change what is not working." data-ar="كل أسبوعين نراجع الأرقام ونعدّل ما لا يعمل.">كل أسبوعين نراجع الأرقام ونعدّل ما لا يعمل.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="results" aria-labelledby="res-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="kicker" data-en="Results" data-ar="النتائج">النتائج</p>
+        <h2 class="h2" id="res-h" data-en="Results you can measure" data-ar="نتائج يمكن قياسها">نتائج يمكن قياسها</h2>
+      </div>
+    </div>
+    <div class="res__grid">
+      <div>
+        <div class="ba smp" id="ba">
+          <div class="ba__layer ba__after" aria-hidden="true">
+            <div class="ba__bg"></div>
+            <div class="ba__rim"></div>
+            <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" style="position:absolute;inset:0;width:100%;height:100%">
+              <use href="#fig-hero" fill="#8d8577"/>
+            </svg>
+          </div>
+          <div class="ba__layer ba__before" aria-hidden="true">
+            <div class="ba__bg"></div>
+            <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" style="position:absolute;inset:0;width:100%;height:100%">
+              <g transform="translate(-12,10) scale(1.09,1.02)"><use href="#fig-hero" fill="#4a4a55"/></g>
+            </svg>
+          </div>
+          <span class="ba__line" aria-hidden="true"></span>
+          <span class="ba__knob" aria-hidden="true"></span>
+          <span class="ba__tag ba__tag--b" data-en="Before" data-ar="قبل">قبل</span>
+          <span class="ba__tag ba__tag--a" data-en="After" data-ar="بعد">بعد</span>
+          <input class="ba__input" id="barange" type="range" min="0" max="100" value="50" step="1" dir="ltr" aria-label="Before and after comparison" data-aria-en="Before and after comparison" data-aria-ar="مقارنة قبل وبعد">
+        </div>
+        <span class="ba__hint" data-en="Drag to compare." data-ar="اسحب للمقارنة.">اسحب للمقارنة.</span>
+      </div>
+      <div class="res__list">
+        <div class="res__i smp"><div class="res__n">−14 kg</div><div class="res__l" data-en="in 12 weeks" data-ar="في 12 أسبوع">في 12 أسبوع</div></div>
+        <div class="res__i smp"><div class="res__n">+7 kg</div><div class="res__l" data-en="lean mass in 16 weeks" data-ar="كتلة عضلية في 16 أسبوع">كتلة عضلية في 16 أسبوع</div></div>
+        <div class="res__i smp"><div class="res__n">9</div><div class="res__l" data-en="weeks to a first pull-up" data-ar="أسبوع لأول عقلة">أسبوع لأول عقلة</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="credentials" aria-labelledby="cred-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="kicker" data-en="Credentials" data-ar="الاعتمادات">الاعتمادات</p>
+        <h2 class="h2" id="cred-h" data-en="Paper behind the plan" data-ar="ورق ورا الخطة">ورق ورا الخطة</h2>
+      </div>
+    </div>
+    <div class="creds">
+      <div class="cred smp">
+        <div class="cred__slot"><svg viewBox="0 0 240 180" style="color:#6d6a63" role="img" aria-label="Certificate placeholder"><use href="#cert"/></svg></div>
+        <p class="cred__cap" data-en="Certified strength coach" data-ar="مدرب قوة معتمد">مدرب قوة معتمد</p>
+      </div>
+      <div class="cred smp">
+        <div class="cred__slot"><svg viewBox="0 0 240 180" style="color:#6d6a63" role="img" aria-label="Certificate placeholder"><use href="#cert"/></svg></div>
+        <p class="cred__cap" data-en="Sports nutrition" data-ar="تغذية رياضية">تغذية رياضية</p>
+      </div>
+      <div class="cred smp">
+        <div class="cred__slot"><svg viewBox="0 0 240 180" style="color:#6d6a63" role="img" aria-label="Certificate placeholder"><use href="#cert"/></svg></div>
+        <p class="cred__cap" data-en="Rehab and mobility" data-ar="تأهيل ومرونة">تأهيل ومرونة</p>
+      </div>
+      <div class="cred smp">
+        <div class="cred__slot"><svg viewBox="0 0 240 180" style="color:#6d6a63" role="img" aria-label="Certificate placeholder"><use href="#cert"/></svg></div>
+        <p class="cred__cap" data-en="First aid" data-ar="إسعافات أولية">إسعافات أولية</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="packages" aria-labelledby="pkg-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="kicker" data-en="Packages" data-ar="الباقات">الباقات</p>
+        <h2 class="h2" id="pkg-h" data-en="Choose your starting point" data-ar="اختر نقطة البداية">اختر نقطة البداية</h2>
+      </div>
+      <div class="loadbar" id="loadbar" data-load="0" aria-hidden="true">
+        <span class="loadbar__cap" data-en="Load" data-ar="الحِمل">الحِمل</span>
+        <span class="loadbar__rail">
+          <span class="loadbar__bar"></span>
+          <span class="loadbar__p" data-i="1"></span>
+          <span class="loadbar__p" data-i="2"></span>
+          <span class="loadbar__p" data-i="3"></span>
+        </span>
+        <span class="loadbar__v" data-v="0" data-en="—" data-ar="—">—</span>
+        <span class="loadbar__v" data-v="1" data-en="4 weeks" data-ar="4 أسابيع">4 أسابيع</span>
+        <span class="loadbar__v" data-v="2" data-en="12 weeks" data-ar="12 أسبوع">12 أسبوع</span>
+        <span class="loadbar__v" data-v="3" data-en="24 weeks" data-ar="24 أسبوع">24 أسبوع</span>
+      </div>
+    </div>
+    <div class="pkgs">
+      <article class="pkg smp" data-load="1" tabindex="0">
+        <h3 class="pkg__name" data-en="Start" data-ar="البداية">البداية</h3>
+        <p class="pkg__dur" data-en="4 weeks" data-ar="4 أسابيع">4 أسابيع</p>
+        <p class="pkg__price">1,500<span class="pkg__cur" data-en="EGP" data-ar="ج.م">ج.م</span></p>
+        <ul class="pkg__feat">
+          <li data-en="3 sessions a week" data-ar="3 جلسات أسبوعيًا">3 جلسات أسبوعيًا</li>
+          <li data-en="Written plan and food guide" data-ar="خطة مكتوبة ودليل تغذية">خطة مكتوبة ودليل تغذية</li>
+          <li data-en="Weekly check-in" data-ar="متابعة أسبوعية">متابعة أسبوعية</li>
+        </ul>
+        <div class="pkg__cta"><a class="btn btn--sec" href="#cta" data-en="Choose Start" data-ar="اختر البداية">اختر البداية</a></div>
+      </article>
+      <article class="pkg pkg--hi smp" data-load="2" tabindex="0">
+        <span class="pkg__mark" data-en="Most chosen" data-ar="الأكثر اختيارًا">الأكثر اختيارًا</span>
+        <h3 class="pkg__name" data-en="Build" data-ar="البناء">البناء</h3>
+        <p class="pkg__dur" data-en="12 weeks" data-ar="12 أسبوع">12 أسبوع</p>
+        <p class="pkg__price">3,900<span class="pkg__cur" data-en="EGP" data-ar="ج.م">ج.م</span></p>
+        <ul class="pkg__feat">
+          <li data-en="4 sessions a week" data-ar="4 جلسات أسبوعيًا">4 جلسات أسبوعيًا</li>
+          <li data-en="Plan, food and recovery" data-ar="خطة وتغذية واستشفاء">خطة وتغذية واستشفاء</li>
+          <li data-en="Check-ins every three days" data-ar="متابعة كل 3 أيام">متابعة كل 3 أيام</li>
+        </ul>
+        <div class="pkg__cta"><a class="btn" href="#cta" data-en="Choose Build" data-ar="اختر البناء">اختر البناء</a></div>
+      </article>
+      <article class="pkg smp" data-load="3" tabindex="0">
+        <h3 class="pkg__name" data-en="Elite" data-ar="النخبة">النخبة</h3>
+        <p class="pkg__dur" data-en="24 weeks" data-ar="24 أسبوع">24 أسبوع</p>
+        <p class="pkg__price">7,200<span class="pkg__cur" data-en="EGP" data-ar="ج.م">ج.م</span></p>
+        <ul class="pkg__feat">
+          <li data-en="5 sessions a week" data-ar="5 جلسات أسبوعيًا">5 جلسات أسبوعيًا</li>
+          <li data-en="Video form review on every lift" data-ar="مراجعة فيديو لكل تمرين">مراجعة فيديو لكل تمرين</li>
+          <li data-en="Weekly call and full adjustment" data-ar="مكالمة أسبوعية وتعديل كامل">مكالمة أسبوعية وتعديل كامل</li>
+        </ul>
+        <div class="pkg__cta"><a class="btn btn--sec" href="#cta" data-en="Choose Elite" data-ar="اختر النخبة">اختر النخبة</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="kicker" data-en="Reviews" data-ar="آراء">آراء</p>
+        <h2 class="h2" id="rev-h" data-en="In their words" data-ar="بكلامهم">بكلامهم</h2>
+      </div>
+      <div class="railbtns">
+        <button class="railbtn" id="railprev" type="button" aria-label="Previous reviews" data-aria-en="Previous reviews" data-aria-ar="آراء سابقة"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button>
+        <button class="railbtn" id="railnext" type="button" aria-label="Next reviews" data-aria-en="Next reviews" data-aria-ar="آراء تالية"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="#arr"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="rail">
+      <article class="card smp">
+        <p class="card__q" data-en="I trained for years without a plan. The first four weeks gave me something I could actually keep, and my squat finally moved." data-ar="اتدربت سنين من غير خطة. أول أربع أسابيع ادتني حاجة أقدر ألتزم بيها، والقرفصاء أخيرًا اتحركت.">اتدربت سنين من غير خطة. أول أربع أسابيع ادتني حاجة أقدر ألتزم بيها، والقرفصاء أخيرًا اتحركت.</p>
+        <div class="card__by">
+          <span class="card__av" aria-hidden="true"><svg viewBox="0 0 64 64" style="color:#6d6a63"><use href="#fig-bust"/></svg></span>
+          <span class="card__nm" data-en="Client name" data-ar="اسم العميل">اسم العميل</span>
+        </div>
+      </article>
+      <article class="card smp">
+        <p class="card__q" data-en="The check-ins did it. Someone noticed when I skipped, and the plan changed instead of repeating itself." data-ar="المتابعة اليومية هي اللي عملت الفرق. حد لاحظ لما غبت، والخطة اتغيرت مش اتكررت.">المتابعة اليومية هي اللي عملت الفرق. حد لاحظ لما غبت، والخطة اتغيرت مش اتكررت.</p>
+        <div class="card__by">
+          <span class="card__av" aria-hidden="true"><svg viewBox="0 0 64 64" style="color:#6d6a63"><use href="#fig-bust"/></svg></span>
+          <span class="card__nm" data-en="Client name" data-ar="اسم العميل">اسم العميل</span>
+        </div>
+      </article>
+      <article class="card smp">
+        <p class="card__q" data-en="Online coaching that feels like standing next to him. Video review on every lift, a call every week." data-ar="تدريب أونلاين كأنه واقف جنبي. مراجعة فيديو لكل تمرين، ومكالمة كل أسبوع.">تدريب أونلاين كأنه واقف جنبي. مراجعة فيديو لكل تمرين، ومكالمة كل أسبوع.</p>
+        <div class="card__by">
+          <span class="card__av" aria-hidden="true"><svg viewBox="0 0 64 64" style="color:#6d6a63"><use href="#fig-bust"/></svg></span>
+          <span class="card__nm" data-en="Client name" data-ar="اسم العميل">اسم العميل</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="kicker" data-en="FAQ" data-ar="أسئلة">أسئلة</p>
+        <h2 class="h2" id="faq-h" data-en="Questions, answered" data-ar="أسئلة وأجوبة">أسئلة وأجوبة</h2>
+      </div>
+    </div>
+    <div class="faq">
+      <details>
+        <summary><span data-en="Do I need a gym membership?" data-ar="محتاج اشتراك جيم؟">محتاج اشتراك جيم؟</span><span class="faq__ic" aria-hidden="true"></span></summary>
+        <p class="faq__a" data-en="No. Plans can be written for a gym, a home setup, or both." data-ar="لأ. الخطة تتكتب لجيم أو لبيتك أو للاتنين.">لأ. الخطة تتكتب لجيم أو لبيتك أو للاتنين.</p>
+      </details>
+      <details>
+        <summary><span data-en="How soon will I see results?" data-ar="هشوف نتيجة امتى؟">هشوف نتيجة امتى؟</span><span class="faq__ic" aria-hidden="true"></span></summary>
+        <p class="faq__a" data-en="Strength usually improves in the first weeks. Visible change depends on your starting point and how consistently you train." data-ar="القوة بتتحسن عادة في أول أسابيع. التغيير الظاهر بيعتمد على نقطة بدايتك وانتظامك.">القوة بتتحسن عادة في أول أسابيع. التغيير الظاهر بيعتمد على نقطة بدايتك وانتظامك.</p>
+      </details>
+      <details>
+        <summary><span data-en="Do you coach online?" data-ar="بتدرب أونلاين؟">بتدرب أونلاين؟</span><span class="faq__ic" aria-hidden="true"></span></summary>
+        <p class="faq__a" data-en="Yes. Online clients get the same plan, video form reviews and weekly calls." data-ar="أيوه. متدربين الأونلاين بياخدوا نفس الخطة ومراجعة فيديو ومكالمات أسبوعية.">أيوه. متدربين الأونلاين بياخدوا نفس الخطة ومراجعة فيديو ومكالمات أسبوعية.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="cta" aria-labelledby="cta-h">
+  <span class="cta__glow" aria-hidden="true"></span>
+  <div class="wrap">
+    <h2 id="cta-h" data-en="Start with a conversation." data-ar="ابدأ بمحادثة.">ابدأ بمحادثة.</h2>
+    <p data-en="Tell us your goal and your week. We reply with the right package within a day." data-ar="أخبرنا بهدفك وأسبوعك، ونرد عليك بالباقة المناسبة خلال يوم.">أخبرنا بهدفك وأسبوعك، ونرد عليك بالباقة المناسبة خلال يوم.</p>
+    <div class="cta__row">
+      <a class="btn btn--pri" href="#" id="wa" data-en="Message on WhatsApp" data-ar="كلمني واتساب">كلمني واتساب</a>
+    </div>
+    <div class="socials">
+      <a class="btn btn--sec btn--sm" href="#" data-en="Instagram" data-ar="إنستجرام">إنستجرام</a>
+      <a class="btn btn--sec btn--sm" href="#" data-en="TikTok" data-ar="تيك توك">تيك توك</a>
+      <a class="btn btn--sec btn--sm" href="#" data-en="YouTube" data-ar="يوتيوب">يوتيوب</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <span class="logo" style="margin-inline-end:0">MN</span>
+    <small data-en="© 2026 Captain MN. All rights reserved." data-ar="© 2026 الكابتن MN. جميع الحقوق محفوظة.">© 2026 الكابتن MN. جميع الحقوق محفوظة.</small>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="Back to top" data-aria-en="Back to top" data-aria-ar="أعلى الصفحة">
+  <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><use href="#up"/></svg>
+</button>
+<span class="grain" aria-hidden="true"></span>
+
+<script>
+(function () {
+  'use strict';
+
+  var doc = document.documentElement;
+  var RM = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var LSKEY = 'mn-coach-lang';
+
+  function readStore(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
+  function writeStore(k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
+
+  var h1 = document.getElementById('hero-h');
+  var rotw = document.getElementById('rotw');
+  var langBtn = document.getElementById('lang');
+  var LANG = readStore(LSKEY) === 'en' ? 'en' : 'ar';
+  var rotTimer = null;
+
+  function splitH1(lang) {
+    var txt = h1.getAttribute('data-' + lang) || '';
+    h1.setAttribute('aria-label', txt);
+    while (h1.firstChild) { h1.removeChild(h1.firstChild); }
+    var words = txt.split(/\s+/);
+    var i = 0;
+    for (var w = 0; w < words.length; w++) {
+      var u = document.createElement('span');
+      u.className = 'u';
+      u.style.setProperty('--i', i++);
+      if (lang === 'en') {
+        var chars = words[w].split('');
+        for (var c = 0; c < chars.length; c++) {
+          var l = document.createElement('span');
+          l.className = 'l';
+          l.textContent = chars[c];
+          u.appendChild(l);
+        }
+      } else {
+        u.className = 'u l';
+        u.textContent = words[w];
+      }
+      h1.appendChild(u);
+    }
+  }
+
+  function startRot(lang) {
+    if (rotTimer) { clearInterval(rotTimer); rotTimer = null; }
+    var raw = rotw.getAttribute(lang === 'en' ? 'data-words-en' : 'data-words-ar') || '';
+    var list = raw.split('|');
+    var idx = 0;
+    while (rotw.firstChild) { rotw.removeChild(rotw.firstChild); }
+    var first = document.createElement('span');
+    first.className = 'in';
+    first.textContent = list[0];
+    rotw.appendChild(first);
+    if (RM.matches || list.length < 2) { return; }
+    rotTimer = window.setInterval(function () {
+      idx = (idx + 1) % list.length;
+      var s = document.createElement('span');
+      s.textContent = list[idx];
+      while (rotw.firstChild) { rotw.removeChild(rotw.firstChild); }
+      rotw.appendChild(s);
+      void s.offsetWidth;
+      s.classList.add('in');
+    }, 2400);
+  }
+
+  function applyLang(lang) {
+    LANG = lang;
+    doc.setAttribute('lang', lang);
+    doc.setAttribute('dir', lang === 'en' ? 'ltr' : 'rtl');
+    var els = document.querySelectorAll('[data-en]');
+    for (var i = 0; i < els.length; i++) {
+      var v = els[i].getAttribute('data-' + lang);
+      if (v !== null) { els[i].textContent = v; }
+    }
+    var arias = document.querySelectorAll('[data-aria-en]');
+    for (var a = 0; a < arias.length; a++) {
+      var av = arias[a].getAttribute('data-aria-' + lang);
+      if (av !== null) { arias[a].setAttribute('aria-label', av); }
+    }
+    langBtn.textContent = langBtn.getAttribute('data-label-' + lang);
+    langBtn.setAttribute('aria-label', lang === 'en' ? 'Switch to Arabic' : 'Switch to English');
+    splitH1(lang);
+    startRot(lang);
+    writeStore(LSKEY, lang);
+  }
+
+  langBtn.addEventListener('click', function () {
+    applyLang(LANG === 'ar' ? 'en' : 'ar');
+  });
+
+  var GLYPHS = { ar: ['ق', 'و', 'ة', 'ج', 'م', 'س'], en: ['S', 'T', 'R', 'O', 'N', 'G'] };
+  var COLORS = ['#f3efe7', '#c9a46b', '#e5322d'];
+
+  function burst(x, y) {
+    if (RM.matches) { return; }
+    var set = GLYPHS[LANG] || GLYPHS.ar;
+    for (var i = 0; i < 7; i++) {
+      var s = document.createElement('span');
+      s.className = 'burst';
+      s.textContent = set[Math.floor(Math.random() * set.length)];
+      var ang = Math.random() * Math.PI * 2;
+      var dist = 50 + Math.random() * 80;
+      s.style.left = x + 'px';
+      s.style.top = y + 'px';
+      s.style.setProperty('--dx', (Math.cos(ang) * dist).toFixed(1) + 'px');
+      s.style.setProperty('--dy', (-Math.abs(Math.sin(ang)) * dist - 18).toFixed(1) + 'px');
+      s.style.setProperty('--rot', (Math.random() * 120 - 60).toFixed(0) + 'deg');
+      s.style.color = COLORS[i % 3];
+      s.addEventListener('animationend', function () {
+        if (this.parentNode) { this.parentNode.removeChild(this); }
+      });
+      document.body.appendChild(s);
+    }
+  }
+
+  document.addEventListener('pointerdown', function (e) {
+    var t = e.target;
+    if (!t || typeof t.closest !== 'function') { return; }
+    if (t.closest('input, textarea, select, summary, #lang')) { return; }
+    burst(e.clientX, e.clientY);
+  }, { passive: true });
+
+  var tilt = document.getElementById('tilt');
+  if (tilt && !RM.matches) {
+    var holder = tilt.parentNode;
+    holder.addEventListener('pointermove', function (e) {
+      var r = holder.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width - 0.5;
+      var py = (e.clientY - r.top) / r.height - 0.5;
+      tilt.style.transform = 'rotateY(' + (px * 14).toFixed(2) + 'deg) rotateX(' + (-py * 14).toFixed(2) + 'deg)';
+    });
+    holder.addEventListener('pointerleave', function () {
+      tilt.style.transform = '';
+    });
+  }
+
+  var ba = document.getElementById('ba');
+  var barange = document.getElementById('barange');
+  function setP(v) { ba.style.setProperty('--p', v + '%'); }
+  barange.addEventListener('input', function () { setP(this.value); });
+  setP(barange.value);
+
+  var rail = document.getElementById('rail');
+  function scrollRail(k) {
+    var sign = doc.getAttribute('dir') === 'rtl' ? -1 : 1;
+    var step = Math.min(rail.clientWidth * 0.85, 360);
+    rail.scrollBy({ left: sign * k * step, behavior: RM.matches ? 'auto' : 'smooth' });
+  }
+  document.getElementById('railnext').addEventListener('click', function () { scrollRail(1); });
+  document.getElementById('railprev').addEventListener('click', function () { scrollRail(-1); });
+
+  var steps = Array.prototype.slice.call(document.querySelectorAll('.step'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        entries[i].target.classList.toggle('on', entries[i].isIntersecting);
+      }
+    }, { rootMargin: '-42% 0px -42% 0px', threshold: 0 });
+    for (var s = 0; s < steps.length; s++) { io.observe(steps[s]); }
+  } else {
+    for (var s2 = 0; s2 < steps.length; s2++) { steps[s2].classList.add('on'); }
+  }
+
+  var loadbar = document.getElementById('loadbar');
+  var pkgs = Array.prototype.slice.call(document.querySelectorAll('.pkg'));
+  function loadTo(n) {
+    if (loadbar) { loadbar.setAttribute('data-load', String(n)); }
+  }
+  pkgs.forEach(function (p) {
+    var n = p.getAttribute('data-load');
+    p.addEventListener('pointerenter', function () { loadTo(n); });
+    p.addEventListener('pointerleave', function () { loadTo(0); });
+    p.addEventListener('focusin', function () { loadTo(n); });
+    p.addEventListener('focusout', function () { loadTo(0); });
+  });
+
+  var prog = document.getElementById('prog');
+  var totop = document.getElementById('totop');
+  var ticking = false;
+
+  function onScroll() {
+    if (ticking) { return; }
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      var max = doc.scrollHeight - window.innerHeight;
+      var y = window.pageYOffset || doc.scrollTop || 0;
+      var p = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
+      prog.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+      if (y > 600) { totop.classList.add('on'); } else { totop.classList.remove('on'); }
+      ticking = false;
+    });
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+
+  totop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: RM.matches ? 'auto' : 'smooth' });
+  });
+
+  applyLang(LANG);
+  onScroll();
+})();
+</script>
+</body>
+</html>
