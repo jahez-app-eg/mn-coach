@@ -226,7 +226,10 @@ html[lang="ar"] .marq__w{text-transform:none}
 .marq__dot{width:6px;height:6px;background:var(--red);flex:0 0 auto;transform:rotate(45deg)}
 /* ---------- method ---------- */
 .method__grid{display:grid;gap:clamp(26px,5vw,60px);align-items:start}
-@media (min-width:900px){.method__grid{grid-template-columns:.9fr 1.1fr}}
+@media (min-width:900px){
+  .method__grid{grid-template-columns:.9fr 1.1fr}
+  .steps{min-height:min(74vh,700px);align-content:space-between}
+}
 .method__head{position:sticky;top:calc(78px + env(safe-area-inset-top));align-self:start}
 .method__head .lead{margin-top:clamp(12px,2vw,18px);max-width:34ch}
 .steps{counter-reset:st;display:grid;gap:clamp(22px,3.2vw,38px)}
@@ -1046,11 +1049,14 @@ html[lang="ar"] .ftr small{letter-spacing:0;font-size:.78rem}
     var mid = window.innerHeight / 2;
     var best = null;
     var bestD = Infinity;
-    for (var i = 0; i < live.length; i++) {
-      var r = live[i].getBoundingClientRect();
+    var pool = live.length ? live : steps;
+    for (var i = 0; i < pool.length; i++) {
+      var r = pool[i].getBoundingClientRect();
+      if (!live.length && (r.bottom < 0 || r.top > window.innerHeight)) { continue; }
       var d = Math.abs(r.top + r.height / 2 - mid);
-      if (d < bestD) { bestD = d; best = live[i]; }
+      if (d < bestD) { bestD = d; best = pool[i]; }
     }
+    if (!best) { return; }
     for (var j = 0; j < steps.length; j++) { steps[j].classList.toggle('on', steps[j] === best); }
   }
   if ('IntersectionObserver' in window) {
